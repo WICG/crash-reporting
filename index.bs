@@ -250,7 +250,7 @@ buffer spanning the two processes. This is what the Chromium implementation of t
 
     1. Let |cachedThis| be [=this=].
 
-    1. Let |promise| be a [=a new promise=].
+    1. Let |promise| be [=a new promise=].
 
     1. Run these steps [=in parallel=]:
 
