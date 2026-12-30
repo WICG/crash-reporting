@@ -90,7 +90,7 @@ A [=crash report=]'s [=report/body=], represented in JavaScript by
 {{CrashReportBody}}, contains the following fields:
 
 * <dfn for="CrashReportBody">reason</dfn>: A more specific classification of the
-  type of crash that occured, if known, or omitted otherwise. The valid
+  type of crash that occurred, if known, or omitted otherwise. The valid
   <a>reason</a> strings are shown below.
 
 <table border=1 cellpadding=5px style="border-collapse: collapse;">
