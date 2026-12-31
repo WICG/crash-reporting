@@ -140,7 +140,7 @@ A [=crash report=]'s [=report/body=], represented in JavaScript by
 
 Note: Crash reports are not observable to JavaScript, as the page which would
 receive them is, by definition, not able to. The IDL description of
-CrashReportBody exists in this spec to provide a JSON-seriaizable interface
+CrashReportBody exists in this spec to provide a JSON-serializable interface
 whose serialization can be embedded in the out-of-band reports.
 
 [=Crash Reports=] Delivery Priority {#delivery-priority}
