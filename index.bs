@@ -6,7 +6,7 @@ Shortname: crash-reporting
 Group: WICG
 Editor: Ian Clelland 76841, Google Inc., iclelland@google.com
 Abstract:
-  This document defines mechanism for reporing browser crashes to site owners
+  This document defines a mechanism for reporting browser crashes to site owners
   through the use of the Reporting API.
 Level: 1
 Indent: 2
